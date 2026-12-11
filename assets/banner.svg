@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="244" viewBox="0 0 1200 244"
+     role="img" aria-labelledby="title">
+  <title id="title">Romain Stride</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.25" fill="#8099ab" opacity=".18"/>
+    </pattern>
+    <linearGradient id="wave" gradientUnits="userSpaceOnUse" x1="690" x2="1240">
+      <stop stop-color="#9cff93" stop-opacity="0"/>
+      <stop offset=".38" stop-color="#9cff93" stop-opacity=".85"/>
+      <stop offset=".82" stop-color="#00cffc" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#00cffc" stop-opacity=".18"/>
+    </linearGradient>
+    <clipPath id="bounds">
+      <rect width="1200" height="244" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bounds)">
+    <rect width="1200" height="244" fill="#0c0e12"/>
+    <rect width="1200" height="244" fill="url(#grid)"/>
+
+    <g fill="none" stroke="url(#wave)" stroke-width="1.6">
+      <path d="M690 236 C875 236 866 -86 1040 61 S1190 183 1280 89"/>
+      <path d="M690 232 C875 232 874 -74 1040 68 S1190 168 1280 78"/>
+      <path d="M690 228 C875 228 882 -62 1040 75 S1190 153 1280 67"/>
+      <path d="M690 224 C875 224 890 -50 1040 82 S1190 138 1280 56"/>
+      <path d="M690 220 C875 220 898 -38 1040 89 S1190 123 1280 45"/>
+      <path d="M690 216 C875 216 906 -26 1040 96 S1190 108 1280 34"/>
+      <path d="M690 212 C875 212 914 -14 1040 103 S1190 93 1280 23"/>
+      <path d="M690 208 C875 208 922 -2 1040 110 S1190 78 1280 12"/>
+      <path d="M690 204 C875 204 930 10 1040 117 S1190 63 1280 1"/>
+      <path d="M690 200 C875 200 938 22 1040 124 S1190 48 1280 -10"/>
+      <path d="M690 196 C875 196 946 34 1040 131 S1190 33 1280 -21"/>
+      <path d="M690 192 C875 192 954 46 1040 138 S1190 18 1280 -32"/>
+      <path d="M690 188 C875 188 962 58 1040 145 S1190 3 1280 -43"/>
+      <path d="M690 184 C875 184 970 70 1040 152 S1190 -12 1280 -54"/>
+      <path d="M690 180 C875 180 978 82 1040 159 S1190 -27 1280 -65"/>
+      <path d="M690 176 C875 176 986 94 1040 166 S1190 -42 1280 -76"/>
+      <path d="M690 172 C875 172 994 106 1040 173 S1190 -57 1280 -87"/>
+      <path d="M690 168 C875 168 1002 118 1040 180 S1190 -72 1280 -98"/>
+      <path d="M690 164 C875 164 1010 130 1040 187 S1190 -87 1280 -109"/>
+    </g>
+
+    <path d="M66 98l28 24-28 24" fill="none" stroke="#9cff93" stroke-width="10"/>
+    <text x="126" y="152" fill="#f6f6fc" font-family="Helvetica Neue, Arial, sans-serif"
+          font-size="86" font-weight="700" letter-spacing="-3.5"
+          textLength="518" lengthAdjust="spacingAndGlyphs">Romain Stride</text>
+    <path d="M658 155h35" stroke="#9cff93" stroke-width="9"/>
+  </g>
+</svg>
